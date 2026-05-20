@@ -1,0 +1,17 @@
+node_modules/
+target/
+.vite/
+dist/
+*.log
+*.exe
+*.pdb
+*.rlib
+*.dll
+*.lib
+*.exp
+llama-optimizer/src-tauri/target/
+llama-optimizer/tauri_out.log
+llama-optimizer/tauri_err.log
+llama-optimizer/node_modules/
+llama-optimizer/dist/
+llama-optimizer/src-tauri/gen/schemas/
